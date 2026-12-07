@@ -1,8 +1,8 @@
 [Adblock Plus 1.1]
-! Checksum: rz7hkAxeZSMhD7Kkr+34nw
-! Version: 202612070211
+! Checksum: oAf9os8/PezsLZIbSND3jg
+! Version: 202612071252
 ! Title: EasyPrivacy
-! Last modified: 07 Dec 2026 02:11 UTC
+! Last modified: 07 Dec 2026 12:52 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -6150,7 +6150,6 @@ omni.soundestlink.com$image
 ||sodoit.com^$third-party
 ||soflopxl.com^$third-party
 ||softonic-analytics.net^$third-party
-||sojern.com^$third-party
 ||soko.ai^$third-party
 ||sokrati.com^$third-party
 ||sol-data.com^$third-party
