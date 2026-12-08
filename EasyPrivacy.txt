@@ -1,8 +1,8 @@
 [Adblock Plus 1.1]
-! Checksum: JLas6GmotWD+AZqsSQq8nA
-! Version: 202612080402
+! Checksum: O4B7nfeqmRhEioPHYEcizQ
+! Version: 202612081752
 ! Title: EasyPrivacy
-! Last modified: 08 Dec 2026 04:02 UTC
+! Last modified: 08 Dec 2026 17:52 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -2246,6 +2246,7 @@
 /showcounter.php
 /showhits.php?
 /shreddit/perfMetrics
+/sig/1?domain=
 /silveregg/js/cookie_lib.js
 /simple_reach.js
 /simtracker.min.js
@@ -10991,6 +10992,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||uct.service.usercentrics.eu^
 ||ufe.helixo.co/scripts/sdk.min.js
 ||uhit.eu/id/$third-party
+||uhoh.etke.cc^
 ||uid.mediacorp.sg^
 ||uilogging.tcdevops.com^
 ||uim.tifbs.net^
@@ -12266,6 +12268,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cs.nakanohito.jp^
 ||cv-tracker.stanby.com^
 ||delivery.satr.jp/event/
+||dm.slim01.jp^
 ||docomo.ne.jp/scripts/retargeting/retargeting.js
 ||estore.jp/beacon/
 ||ev.tpocdm.com^
