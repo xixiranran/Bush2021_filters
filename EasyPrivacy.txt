@@ -1,8 +1,8 @@
 [Adblock Plus 1.1]
-! Checksum: eOi4BVq7NvGx9RXiazuXSA
-! Version: 202612090522
+! Checksum: Z01VE0tjojJZUkUNO6FVjg
+! Version: 202612092022
 ! Title: EasyPrivacy
-! Last modified: 09 Dec 2026 05:22 UTC
+! Last modified: 09 Dec 2026 20:22 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -3967,6 +3967,7 @@ omni.soundestlink.com$image
 ||re-ads.com^
 ||realtimely.io^
 ||reportic.app^
+||resjscdn.com^
 ||rezync.com^
 ||rfpx1.com^
 ||rkdms.com^
@@ -4159,7 +4160,6 @@ omni.soundestlink.com$image
 ||aaxdetect.com^$third-party
 ||ablecdp.com^$third-party
 ||ablsrv.com^$third-party
-||ablyft.com^$third-party
 ||abmr.net^$third-party
 ||absmartly.io^$third-party
 ||absolstats.co.za^$third-party
@@ -9634,6 +9634,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||location3.com/analytics/
 ||log-*.previewnetworks.com^
 ||log-pq.shopfully.cloud^
+||log.ablyft.com^
 ||log.aimtell.com^
 ||log.aliyuncs.com^
 ||log.cookieyes.com^
