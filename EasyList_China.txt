@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: RgaW2HvvG1VJN4cPINX1Ng
-! Version: 202612250102
+! Checksum: Bq8NY/xz+Yezoizdg7kdVg
+! Version: 202612251002
 ! Title: EasyList China
-! Last modified: 25 Dec 2026 01:02 UTC
+! Last modified: 25 Dec 2026 10:02 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/easylist/easylistchina/
 !
@@ -1321,6 +1321,8 @@ newduba.cn###jq_youxi
 ||hash.trafficmanager.net^
 ||trafficmanager.net/o.js
 !
+||lrk5mekhb.com^
+||ff9nqlpgk.com^
 ||63wtvn4rt3.com^
 ||gfjfgl3cc6.com^
 ||occ4gaa8on.com^
@@ -1330,6 +1332,8 @@ newduba.cn###jq_youxi
 ||22fd5ve0x.com^
 ||zks7bnif2.com^
 ||folkwtunqa.icu^
+||ax2wocj1r.com^
+||inevitable79.com^
 ||t763tnrfrj.com^
 ||likfyuha1h.com^
 ||interesting29.com^
@@ -9959,6 +9963,8 @@ meijutt.*/js/pcjs/
 ||kmh001.com/images/ad/
 !------------------------Specific element hiding rules------------------------!
 159i.net##.a3
+oursogo.com###wp > .none
+oursogo.com##.mn > .none
 169bbs.com##.t_f > div[style="text-align:center;overflow:hidden;margin-bottom:10px;"]
 169bbs.com##.wp[style="width:1200px;"]
 91porna.com##.ssp-layout
