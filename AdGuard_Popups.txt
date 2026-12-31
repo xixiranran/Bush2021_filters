@@ -1,10 +1,10 @@
 ![Adblock Plus 2.0]
-! Checksum: USviuVboCJgZyCJ0snVPiQ
-! Diff-Path: ../patches/19_optimized/19_optimized-s-1798693845-3600.patch
+! Checksum: WQS1BWxDDxzr2cJL3MY2nQ
+! Diff-Path: ../patches/19_optimized/19_optimized-s-1798722653-3600.patch
 ! Title: AdGuard Popups filter (Optimized)
 ! Description: Blocks all kinds of pop-ups that are not necessary for websites' operation according to our Filter policy.
-! Version: 2.0.90.82
-! TimeUpdated: 2026-12-31T05:09:15+00:00
+! Version: 2.0.90.86
+! TimeUpdated: 2026-12-31T13:08:57+00:00
 ! Expires: 5 days (update frequency)
 ://yandex.*/images/_$xhr,method=post
 meteum.ai,ya.ru,yandex.*##+js(abort-on-property-write, __pcodeAllActiveTestIds)
@@ -242,7 +242,6 @@ padovaoggi.it##+js(set-constant, __unfair, true)
 lofi-nopixel.com##+js(abort-on-property-read, nitroAds)
 ||mangatek.com/_astro/AdblockDetector.
 bolognatoday.it##+js(no-setTimeout-if, adblock)
-komiku.org##body:style(overflow: auto !important;)
 kongregate.com##body > div[class][style]:has(> div[class][style] > img[src$="warning_amber_24dp.png"])
 polytranslator.com##+js(addEventListener-defuser, np.detect)
 mgsm.pl##+js(no-setTimeout-if, AdBlock, 2000)
@@ -5747,6 +5746,7 @@ labs.google.com#@##google-hats-survey
 /firebase-app-compat.js$domain=russiatoday.ru
 turkiyegazetesi.com.tr,tozlu.com,ekonomika.org.tr,lagacetadesalamanca.es,lovense.com,evvelcevap.com,wal.yalenkino.org,pibig.info,lefigaro.fr,banki.ru,a2zapk.dev,delfi.lt,ganyancanavari.com,turkcell.com.tr,a101.com.tr,news.mail.ru,realitatea.net,winnipegfreepress.com,tenorshare.com,gzt.com,haber.biz,sakshi.com,shiftdelete.net,community.oneplus.com,lnc.nc,superfilmes.ph,meduza.io,yenisafak.com,offidocs.com,onedio.com,hpplus.jp,fullfilmcibaba1.com,joom.com,nbc.com,maximum.ru,ch3plus.com,dropmefiles.com,rg.ru,reddit.com,life.ru##+js(set-constant, Notification.requestPermission, noopFunc)
 macwelt.de,pcwelt.de##+js(set-constant, firebase.messaging, noopFunc)
+||static-push.subservis.com^$domain=cnnturk.com
 valyuta.az##.altumcode-66pusher-widget
 verbraucherschutz.com###push-subscription-box
 ||nubiapage.com/push-sdk/
@@ -6279,6 +6279,7 @@ gaugau.futabanet.jp,newscientist.com,jiji.com,edp24.co.uk,technologyreview.com,n
 gaugau.futabanet.jp,newscientist.com,jiji.com,edp24.co.uk,technologyreview.com,nordbayern.de,thelocal.ch,morgenpost.de,waz.de,nrz.de,braunschweiger-zeitung.de,abendblatt.de,wolfsburger-nachrichten.de,wolfenbuetteler-zeitung.de,ynet.co.il##div[class="tp-modal"][style^="z-index: 3000"]:style(display: none !important;)
 gaugau.futabanet.jp,newscientist.com,jiji.com,edp24.co.uk,technologyreview.com,nordbayern.de,thelocal.ch,morgenpost.de,waz.de,nrz.de,braunschweiger-zeitung.de,abendblatt.de,wolfsburger-nachrichten.de,wolfenbuetteler-zeitung.de,ynet.co.il##div[class="tp-modal"][style^="z-index: 3000"] ~ div.tp-backdrop:style(display: none !important;)
 gamerant.com,cbr.com,soranews24.com##a[href^="https://www.google.com/preferences/source?q="]
+luxurylaunches.com##div[aria-label="Follow and share Luxurylaunches"]
 matele.be##.matele-google-source
 harvardhealth.org##div[x-data="alpine_popups()"]:style(display: none !important;)
 harvardhealth.org##html, body.overflow-hidden:style(overflow: auto !important;)
@@ -10183,7 +10184,7 @@ agroreview.com,glavcom.ua##.read-us
 greatdeals.com.sg,igeeksblog.com##.lepopup-popup-container
 greatdeals.com.sg,igeeksblog.com##.lepopup-popup-overlay
 wayfair.de##div[data-hb-id="Portal"]
-gamesindustry.biz###newsletters
+usnews.com,gamesindustry.biz###newsletters
 canberratimes.com.au###metered-banner
 forsal.pl,dziennik.pl##.newsButton
 forsal.pl,dziennik.pl##.footerNewsletterContent
@@ -11594,7 +11595,7 @@ guideautoweb.com,reichelt.de###sidebar-newsletter
 glavbukh.ru,fd.ru,26-2.ru###sidebar_mailing
 stavropol.media,ussurmedia.ru,irkutskmedia.ru,krasnoyarskmedia.ru,primamedia.ru,amp.vestiprim.ru,eaomedia.ru,magadanmedia.ru,sakhalinmedia.ru###soc_invites_block
 astron.nl,tn.ru,novayagazeta.eu,world-devices.ru,realty.yandex.ru,education.yandex.ru,deeplearning.ai,embracer.com,kontur.ru,blog.aspose.com,earthsight.org.uk,infobus.*,biblio.com,acf.international,codastory.com,atbmarket.com,dogeat.ru,oggusto.com,pcsecrets.ru,paradoxplaza.com,beforeitsnews.com,nplus1.ru###subscribe
-livelib.ru,buttondown.com,buttondown.email,the-village.ru,psychologies.ru###subscribe-form
+livelib.ru,the-village.ru,psychologies.ru###subscribe-form
 revistamarieclaire.globo.com,revistapegn.globo.com,epocanegocios.globo.com,vogue.globo.com,smh.com.au,theage.com.au###subscribe-newsletter
 loveandlemons.com,every.to,viture.com,vpntesting.com,magilev.by,bobruisk.ru,asiaplustj.info###subscribe-popup
 theglobeandmail.com###subscription-pencil-area
@@ -11919,6 +11920,5 @@ website.com#@#.mailpoet_form
 mopria.org,audiomodern.com,musicalinc.de,mycopilot.ai,thomasmeyerhoefer.com,bakadesuyo.com,apotekfordeg.no,theoatmeal.com,copays.org,nothing.tech,mega-debrid.eu,curvegames.com,news.un.org,norwichzen.org.uk,dereferer.me,syncapps.io,dereferer.link,artisttrust.org,vanguardia.com.mx#@##mc_embed_signup
 spiegel.de#@#:matches-path(/newsletter) a[href^="/newsletter/"]
 @@||alp440.activehosted.com/f/embed.php$domain=openpeople.university
-buttondown.email#@##subscribe-form
 @@||make.activehosted.com/*/embed.php$domain=makezine.com
 @@||sibforms.com/serveUnsub/
