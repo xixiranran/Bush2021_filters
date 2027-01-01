@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: lNdaE52iPRwQ5jrkdpA/sw
-! Version: 202701011702
+! Checksum: rx7PtPAlmf/e6NmxCbYvhA
+! Version: 202701012311
 ! Title: EasyList China
-! Last modified: 01 Jan 2027 17:02 UTC
+! Last modified: 01 Jan 2027 23:11 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/easylist/easylistchina/
 !
